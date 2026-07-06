@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>happy birthday kapil hehe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center px-4">
+  <div class="bg-white shadow-2xl rounded-2xl p-6 sm:p-8 max-w-md w-full text-center">
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-pink-500 mb-4"> HAPPY SPAWN DAY</h1>
+    <p class="text-base sm:text-lg text-gray-700 mb-6">
+      wow why are you genuinely an unc vro thats crazy 
+	ty for lowkey boosting my acc, it doesnt really matter but wooo free ki boosting :D
+	
+    </p>
+
+    <div class="text-5xl sm:text-6xl mb-6">🎀🎀</div>
+
+    <p class="text-gray-600 italic text-sm sm:text-base">
+      I hope we can stay friends till my smart ass dies in a car accident :D
+    </p>
+
+    <button onclick="celebrate()" class="mt-6 px-6 py-3 bg-pink-500 text-white rounded-xl shadow hover:bg-pink-600 transition w-full sm:w-auto">
+      Click for a Surprise YAYY
+    </button>
+
+    <p id="surprise"
+   class="mt-4 text-lg sm:text-xl font-semibold hidden"
+   style="color: #76A1A7;">
+    You are annoying as hell but somehow we've stayed friends so that's cool I GUESS (I actually dont know how to run this bullshit code bro :c ) also I was gonna buy you a GEFORCE RTX 5090 OC but this is much better yk :3
+</p>
+  </div>
+
+  <script>
+    function celebrate() {
+      document.getElementById('surprise').classList.remove('hidden');
+
+      confetti({
+        particleCount: 150,
+        spread: 70,
+        origin: { y: 0.6 }
+      });
+
+      setTimeout(() => {
+        confetti({ particleCount: 100, spread: 120, origin: { x: 0.1 } });
+        confetti({ particleCount: 100, spread: 120, origin: { x: 0.9 } });
+      }, 300);
+    }
+  </script>
+</body>
+</html>
+
